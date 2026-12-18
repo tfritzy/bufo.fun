@@ -12,6 +12,7 @@
     "anxiety",
     "approve",
     "arrival",
+    "avengers",
     "avoids-you",
     "awkward",
     "baby",
@@ -76,6 +77,7 @@
     "low-fi",
     "magic",
     "mario",
+    "marvel",
     "meme",
     "meta",
     "money",
@@ -9334,6 +9336,186 @@
       "id": "bufos-in-love",
       "fileType": "png",
       "tags": []
+    },
+    {
+      "id": "bufo-ant-man",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-black-widow",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-captain-america",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-captain-america-sam-wilson",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-captain-marvel",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-doctor-strange",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-falcon-joaquin-torres",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-hawkeye",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-hulk",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-iron-man",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-mysterio",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-nebula",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-rocket-raccoon",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-scarlet-witch",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-shang-chi",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-spider-man",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-thanos-armored",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-thor",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-vision",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
+    },
+    {
+      "id": "bufo-war-machine",
+      "fileType": "png",
+      "tags": [
+        "reference",
+        "avengers",
+        "marvel"
+      ]
     }
   ]
 }
